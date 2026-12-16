@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ArmstrongNumbersFilter.Tests/ArmstrongNumbersFilter.Tests.csproj" />
+  <Project Path="ArmstrongNumbersFilter/ArmstrongNumbersFilter.csproj" />
+</Solution>
