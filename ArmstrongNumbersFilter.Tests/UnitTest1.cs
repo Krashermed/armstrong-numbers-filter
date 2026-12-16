@@ -22,5 +22,5 @@ public class Tests
         int[] expected = [0, 7, 153, 370, 371, 407, 1634, 8208, 9474];
 
         Assert.That(actual, Is.EquivalentTo(expected));
-    }//s
+    }
 }
